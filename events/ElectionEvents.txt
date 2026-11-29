@@ -53,15 +53,25 @@ country_event = {
 	}
 
 	option = {
+		name = election.2.a
+		# SPTchange
+		trigger = {
+			NOT = { original_tag = FRA }
+			NOT = { original_tag = ROM }
+		}
 		ai_chance = { 
 			base = 1
 		}
-		name = election.2.a
 		add_ideas = low_economic_mobilisation
 	}
 
 	option = {
 		name = election.2.b
+		# SPTchange
+		trigger = {
+			NOT = { original_tag = FRA }
+			NOT = { original_tag = ROM }
+		}
 		ai_chance = {
 			base = 0
 			modifier = {
@@ -73,14 +83,17 @@ country_event = {
 		add_war_support = -0.05
 	}
 
-	#SPTChange bailout. Currently limited to France.
+	#SPTChange bailout. Currently limited to France and Romania
 	option = {
 		name = spt_election_bailout
 		ai_chance = {
-			base = 0
+			base = 1
 		}
 		trigger = {
-			tag = FRA
+			OR = {
+				original_tag = FRA
+				original_tag = ROM
+			}
 		}
 		hidden_effect = {
 			news_event = {

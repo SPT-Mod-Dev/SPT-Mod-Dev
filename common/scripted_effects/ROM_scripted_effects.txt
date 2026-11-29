@@ -211,7 +211,7 @@ ROM_add_country_tier_2_buff = {
 		add_to_variable = {
 			# SPTchange
 			# ROM.ROM_diplo_mountaineers_special_forces_contribution_factor = -0.05
-			ROM.ROM_diplo_pp_gain = 0.05
+			ROM.ROM_diplo_pp_gain = 0.1
 		}
 	}
 	else_if = {
@@ -324,7 +324,7 @@ ROM_add_country_tier_3_buff = {
 		add_to_variable = {
 			# SPTchange
 			# ROM.ROM_diplo_mountaineers_special_forces_contribution_factor = -0.1
-			ROM.ROM_diplo_pp_gain = 0.1
+			ROM.ROM_diplo_pp_gain = 0.15
 		}
 	}
 	else_if = {
@@ -419,7 +419,9 @@ ROM_add_country_tier_4_buff = {
 			original_tag = CZE
 		}
 		add_to_variable = {
-			ROM.ROM_diplo_production_speed_arms_factory_factor = 0.03
+			# SPTchange
+			# ROM.ROM_diplo_production_speed_arms_factory_factor = 0.03
+			ROM.ROM_diplo_production_speed_industrial_complex_factor = 0.03
 		}
 	}
 	else_if = {
@@ -565,7 +567,9 @@ ROM_add_country_tier_5_buff = {
 			original_tag = CZE
 		}
 		add_to_variable = {
-			ROM.ROM_diplo_production_speed_arms_factory_factor = 0.07
+			# SPTchange
+			# ROM.ROM_diplo_production_speed_arms_factory_factor = 0.07
+			ROM.ROM_diplo_production_speed_industrial_complex_factor = 0.07
 		}
 	}
 	else_if = {
@@ -781,7 +785,7 @@ ROM_start_diplo_mechanic = {
 	every_other_country = {
 		limit = {
 			OR = {
-				# SPTchange - limited international cooperation mechanic to only axis members
+				# SPTchange - limited international cooperation mechanic to only axis members + czechs
 				# has_opinion_modifier = BFTB_balkan_pact_enemy
 				# has_opinion_modifier = BFTB_balkan_pact_ally
 				# has_guaranteed = ROOT
@@ -793,6 +797,7 @@ ROM_start_diplo_mechanic = {
 				# original_tag = SOV
 				original_tag = BUL
 				original_tag = ITA
+				original_tag = CZE # SPTchange
 			}
 		}
 

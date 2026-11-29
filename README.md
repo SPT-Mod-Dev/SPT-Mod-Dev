@@ -1,5 +1,24 @@
 # Saving Private Tryin' Historical MP Full Changelog
 
+### 4.4.2
+
+#### Decisions
+ - Romania and Bulgaria can now manually swap to fascism
+
+#### Brazil
+ - Can now annex Mexico via decision again
+
+#### Romania
+ - Removed the "A Legionary Balkan State" focus
+ - Got the France treatment regarding the "Oppose Rearmerment" election event
+ - International Cooperation
+    - Increased the political power gain from Italy
+    - Added Czechoslovakia back as an option
+        - Gives civilian factory construction speed instead of military factory construction speed
+
+#### Hungary
+ - Made the annexation of Carpatho-Ukraine slighty more historically accurate
+
 ### 4.4.1
 
 #### General
