@@ -44,6 +44,7 @@ ideas = {
 			}
 		}
 
+		# Special Forces Cap
 		SPT_sf_cap_28Nplus10M = {
 			allowed = {
 			}
@@ -159,6 +160,50 @@ ideas = {
 
 			modifier = {
 				special_forces_min = 96
+			}
+		}
+
+		# Vol Cap
+		SPT_vol_cap_9 = {
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				send_volunteer_size = 9
+				air_volunteer_cap = 2
+			}
+		}
+		SPT_vol_cap_6 = {
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				send_volunteer_size = 6
+				air_volunteer_cap = 2
+			}
+		}
+		SPT_vision_vols = {
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				send_volunteer_size = -1
+				air_volunteer_cap = 0
 			}
 		}
 	}
@@ -327,6 +372,28 @@ ideas = {
 				submarine = {
 					build_cost_ic = 50 instant = yes
 				}
+			}
+		}
+		peace_training = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				has_war = yes
+			}
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				experience_gain_army = 0.25
+				training_time_army_factor = -0.89
+				air_training_xp_gain_factor = 10
+				experience_gain_navy_unit_factor = 10
+				air_accidents_factor = -10
+				naval_accidents_chance = -10
+				mobilization_speed = 2
+				army_fuel_consumption_factor = -0.9
+				air_fuel_consumption_factor = -0.9
+				navy_fuel_consumption_factor = -0.99
 			}
 		}
 
@@ -713,6 +780,21 @@ ideas = {
 				cic_to_overlord_factor = 0.15
 				stability_factor = -0.10
 				min_export = 0.25
+			}
+		}
+		SPT_fin_vols = {
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+
+			removal_cost = -1
+
+			picture = FIN_finnish_march_of_conquest
+
+			modifier = {
+				send_volunteer_size = 999
 			}
 		}
 	}

@@ -2,6 +2,16 @@
 
 ### 4.4.2
 
+#### General
+ - All players now gain 1 mastery per day, mastery decisions removed
+ - Added the "Peacetime Training" idea which gives daily xp among other things
+    - xp gain from training set to 0 (maybe?) and the one div training division is removed
+ - Streamlined Volunteers
+    - The only nations who can send land volunteers are the Soviet Union, Germany, Italy, Spain and Finland
+    - The Soviet Union, Germany and Italy can send 10 vols (after Spain does the corresponding focus) and 2 air wings
+    - Finland can send their whole army after the soviets cap
+    - Spain is not changed (can send 90 per nation)
+
 #### Decisions
  - Romania and Bulgaria can now manually swap to fascism
 
