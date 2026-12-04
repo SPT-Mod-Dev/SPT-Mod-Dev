@@ -1,5 +1,34 @@
 # Saving Private Tryin' Historical MP Full Changelog
 
+### 4.4.2
+
+#### General
+ - All players now gain 1 mastery per day, mastery decisions removed
+ - Added the "Peacetime Training" idea which gives daily xp among other things
+    - xp gain from training set to 0 (maybe?) and the one div training division is removed
+ - Streamlined Volunteers
+    - The only nations who can send land volunteers are the Soviet Union, Germany, Italy, Spain and Finland
+    - The Soviet Union, Germany and Italy can send 10 vols (after Spain does the corresponding focus) and 2 air wings
+    - Finland can send their whole army after the soviets cap
+    - Spain is not changed (can send 90 per nation)
+
+#### Decisions
+ - Romania and Bulgaria can now manually swap to fascism
+
+#### Brazil
+ - Can now annex Mexico via decision again
+
+#### Romania
+ - Removed the "A Legionary Balkan State" focus
+ - Got the France treatment regarding the "Oppose Rearmerment" election event
+ - International Cooperation
+    - Increased the political power gain from Italy
+    - Added Czechoslovakia back as an option
+        - Gives civilian factory construction speed instead of military factory construction speed
+
+#### Hungary
+ - Made the annexation of Carpatho-Ukraine slighty more historically accurate
+
 ### 4.4.1
 
 #### General
@@ -68,6 +97,7 @@
 
 #### No Asia
  - UK now gets 15 civs and resource rights in some US states in mid 1940
+ - The HTF now embargo's all axis nations after France capitulates
 
 ### 4.4.0 They said my special forces were weak
 
