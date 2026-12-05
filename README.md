@@ -1,5 +1,19 @@
 # Saving Private Tryin' Historical MP Full Changelog
 
+### 4.4.3
+
+#### General
+ - Mastery from training reverted to vanilla
+ - Removed militia/irregulars unlocks and the irregulars doctrine
+
+#### No Asia
+ - United Kingdom
+    - US Lend Lease Act event
+        - Now doubles the special forces cap (from 14 x 36 width to 28 x 36 width)
+        - Adds 1 research slot
+        - Gives more resources
+        - Adds 1000 convoys
+
 ### 4.4.2
 
 #### General
