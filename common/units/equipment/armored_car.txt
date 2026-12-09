@@ -1,69 +1,39 @@
-# All equipment based on light tank chassis
+# SPTCHANGE Designeable Armored Cars
+#
+#
+# Removing these definitions outright breaks anything that still refers to them:
+#   - existing saves ("unknown variant read:armored_car_equipment_1"), after which the
+#     save parser loses its place and reports cascading nonsense at "near line: 0"
+#   - vanilla history files creating starting variants ("Invalid equipment type",
+#     e.g. history/countries/JAP - Japan.txt)
+#   - division templates, AI templates and other mods referencing the old types
+#
+# active = no means they resolve for saves, history and templates but never appear in
+# production. This mirrors vanilla's own handling of transport_plane_equipment_1/2.
+#
+# The armored_car_equipment ARCHETYPE is deliberately NOT defined here — it is the
+# designable chassis in common/units/equipment/ac_chassis.txt, and that definition
+# must win. Armored cars are built through the designer (ac_chassis_0 .. ac_chassis_4);
+# the entries below simply hang off that archetype the same way the chassis do.
+#
+# Stats are Sheep's Mod values, kept so existing stockpiles and equipped divisions in
+# older saves keep sensible numbers. gw_armored_car_equipment and armored_car_at_equipment
+# are Sheep's additions rather than vanilla, included so that load order cannot strand them.
 
 equipments = {
-
-	armored_car_equipment = {
-		year = 1939
-	
-		is_archetype = yes
-		is_buildable = no
-		is_convertable = yes
-		picture = archetype_armored_car_equipment			
-		type = motorized
-		group_by = archetype
-		
-		interface_category = interface_category_armor
-		
-		upgrades = {
-			tank_reliability_upgrade
-			ac_engine_upgrade
-			tank_armor_upgrade
-			tank_gun_upgrade
-		}
-
-		#Misc Abilities
-		maximum_speed 	= 12
-		reliability 	= 0.8
-		#recon 			= 2
-
-		#Defensive Abilities
-		defense 		= 6
-		breakthrough 	= 25
-		hardness 		= 0.65
-		armor_value 	= 20
-
-		#Offensive Abilities
-		soft_attack 	= 18
-		hard_attack 	= 2
-		ap_attack 		= 15
-		air_attack 		= 0
-
-		#Space taken in convoy
-		lend_lease_cost = 10
-		
-		build_cost_ic 	= 4.5
-		resources = {
-			#oil 		= 1
-			steel 		= 2
-		}
-
-		fuel_consumption 	= 1.8
-	}
 
 	# WW1 Armored Car
 	gw_armored_car_equipment = {
 		year = 1914
 	
 		archetype = armored_car_equipment
+		active = no
 		priority = 5
 		visual_level = 0
-		
-		
 
 		#Misc Abilities
 		maximum_speed 	= 9
 		reliability 	= 0.8
-		#recon 			= 1
 
 		#Defensive Abilities
 		defense 		= 4 # SPTchange 2->4
@@ -84,18 +54,18 @@ equipments = {
 		year = 1934
 		
 		archetype = armored_car_equipment
+		active = no
 		parent = gw_armored_car_equipment
 		priority = 10
 		visual_level = 0
 		is_convertable = yes
-
-		#recon = 2
 	}
 
 	armored_car_equipment_2 = {
 		year = 1941
 		
 		archetype = armored_car_equipment
+		active = no
 		parent = armored_car_equipment_1
 		priority = 10
 		visual_level = 1
@@ -119,7 +89,6 @@ equipments = {
 		
 		build_cost_ic = 6
 		resources = {
-			#oil = 1
 			steel = 2
 			tungsten = 1
 		}
@@ -130,6 +99,7 @@ equipments = {
 		year = 1941
 
 		archetype = armored_car_equipment
+		active = no
 		parent = armored_car_equipment_2
 		priority = 10
 		visual_level = 1
@@ -138,7 +108,6 @@ equipments = {
 		#Misc Abilities
 		maximum_speed 	= 12 # SPTchange
 		reliability 	= 0.8
-		#recon 			= 1
 
 		#Defensive Abilities
 		defense 		= 8 # SPTchange
@@ -154,13 +123,10 @@ equipments = {
 		
 		build_cost_ic 	= 7.5
 		resources = {
-			#oil 		= 1
 			steel 		= 2
 			tungsten 	= 1
 		}
 		fuel_consumption = 1.8
 	}
 
-	
-	
 }
