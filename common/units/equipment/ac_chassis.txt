@@ -1,0 +1,186 @@
+################################################################
+#  Expanded Armored Cars - designable armored car chassis
+#  Interwar -> Basic -> Improved -> Advanced -> Modern
+#  Requires: No Step Back (tank designer system)
+################################################################
+
+equipments = {
+
+	# ------------------------------------------------------------
+	# ARCHETYPE
+	# ------------------------------------------------------------
+	armored_car_equipment = {
+		year = 1925
+
+		is_archetype = yes
+		is_buildable = no
+		is_convertable = yes
+		is_frame = yes
+		# must stay armor: the tank designer only opens for armor-type equipment
+		type = armor
+		group_by = archetype	
+		interface_category = interface_category_armor
+
+		# Same engine/armor upgrade sliders as tanks
+		upgrades = {
+			tank_nsb_engine_upgrade
+			tank_nsb_armor_upgrade
+		}
+
+		module_slots = {
+			# Slot order = position in the designer. Vanilla tanks declare the
+			# turret first, then the main gun, so do the same here.
+			turret_type_slot = {
+				required = yes
+				allowed_module_categories = { tank_light_turret_type }
+			}
+			# Main gun - armored car copies of the tank guns (ac_guns.txt)
+			main_armament_slot = {
+				required = yes
+				# every size is listed; each size requires its matching turret
+				allowed_module_categories = {
+				}
+			}
+			# Wheels replace tracked suspension
+			suspension_type_slot = {
+				required = yes
+				allowed_module_categories = { tank_non_tracked_suspension_type }
+			}
+			# Same armor & engine types as tanks
+			armor_type_slot = {
+				required = yes
+				allowed_module_categories = { tank_armor_type }
+			}
+			engine_type_slot = {
+				required = yes
+				allowed_module_categories = { tank_engine_type }
+			}
+			# Same special modules and radios as tanks (easy maintenance,
+			# wet ammo storage, extra ammo, sloped armor, etc.)
+			special_type_slot_1 = {
+				required = no
+				allowed_module_categories = { tank_radio_module tank_special_module}
+			}
+			special_type_slot_2 = special_type_slot_1
+			special_type_slot_3 = special_type_slot_1
+		}
+
+		# Armored cars have one role: no amphibious drive (it would add an
+		# "Amphibious" role).
+		module_count_limit = {
+			module = amphibious_drive
+			count < 1
+		}
+
+		default_modules = {
+			main_armament_slot = empty
+			turret_type_slot = tank_light_one_man_tank_turret
+			suspension_type_slot = tank_wheeled_suspension   # only wheel option on the Inter-War chassis
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+		}
+
+		# Base stats (chassis children override most of these)
+		lend_lease_cost = 4
+		build_cost_ic = 1.3
+		resources = {
+			steel = 1
+		}
+
+		reliability = 0.8
+		maximum_speed = 9
+		defense = 3
+		breakthrough = 2
+		hardness = 0.6
+		armor_value = 6
+		
+		scaled_by_reliability = {
+			max_strength = 0.3
+		}
+	}
+
+	# ------------------------------------------------------------
+	# CHASSIS LEVELS
+	# visual_level picks the vanilla armored car 3D model: the game has
+	# <TAG>_armored_car_0_entity and _1_entity, so only levels 0 and 1 exist.
+	# ------------------------------------------------------------
+
+	# Interwar
+	ac_chassis_0 = {
+		year = 1925
+		archetype = armored_car_equipment
+		priority = 10
+		visual_level = 0
+		module_slots = inherit
+
+		build_cost_ic = 1.3
+		reliability = 0.80
+		maximum_speed = 9
+		armor_value = 6
+		resources = { steel = 1 }
+	}
+
+	# Basic
+	ac_chassis_1 = {
+		year = 1938
+		archetype = armored_car_equipment
+		parent = ac_chassis_0
+		priority = 10
+		visual_level = 0
+		module_slots = inherit
+
+		build_cost_ic = 1.50
+		reliability = 0.85
+		maximum_speed = 10
+		armor_value = 9
+		resources = { steel = 1 }
+	}
+
+	# Improved
+	ac_chassis_2 = {
+		year = 1940
+		archetype = armored_car_equipment
+		parent = ac_chassis_1
+		priority = 10
+		visual_level = 1
+		module_slots = inherit
+
+		build_cost_ic = 1.70
+		reliability = 0.90
+		maximum_speed = 11
+		armor_value = 12
+		resources = { steel = 1 }
+	}
+
+	# Advanced (new)
+	ac_chassis_3 = {
+		year = 1942
+		archetype = armored_car_equipment
+		parent = ac_chassis_2
+		priority = 10
+		visual_level = 1
+		module_slots = inherit
+
+		build_cost_ic = 1.90
+		reliability = 0.95
+		maximum_speed = 12
+		armor_value = 16
+		resources = { steel = 2 }
+	}
+
+	# Modern (new)
+	ac_chassis_4 = {
+		year = 1944
+		archetype = armored_car_equipment
+		parent = ac_chassis_3
+		priority = 10
+		visual_level = 1
+		module_slots = inherit
+
+		build_cost_ic = 2.10
+		reliability = 1.00
+		maximum_speed = 13
+		armor_value = 22
+		resources = { steel = 2 chromium = 1 }
+	}
+}

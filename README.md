@@ -5,6 +5,9 @@
 #### General
  - Mastery from training reverted to vanilla
  - Removed militia/irregulars unlocks and the irregulars doctrine
+ - halved airbase size
+ - made armored cars designeable. Unlocked from light tank chassis research, can use light tank guns and tank modules
+ - light tanks use mechanized terrain mods, armored cars motorized tarrain buffs (effectively slight buffs to attack in bad terrain)
 
 #### No Asia
  - United Kingdom
