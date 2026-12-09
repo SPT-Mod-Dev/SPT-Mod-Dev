@@ -18,6 +18,13 @@ equipments = {
 		is_frame = yes
 		# must stay armor: the tank designer only opens for armor-type equipment
 		type = armor
+		forbid_equipment_type = {
+			anti_air
+			artillery
+			anti_tank
+			flame
+			amphibious
+		}
 		group_by = archetype	
 		interface_category = interface_category_armor
 
@@ -37,8 +44,9 @@ equipments = {
 			# Main gun - armored car copies of the tank guns (ac_guns.txt)
 			main_armament_slot = {
 				required = yes
-				# every size is listed; each size requires its matching turret
 				allowed_module_categories = {
+					tank_small_main_armament
+					tank_flamethrower
 				}
 			}
 			# Wheels replace tracked suspension
@@ -71,6 +79,59 @@ equipments = {
 			module = amphibious_drive
 			count < 1
 		}
+		module_count_limit = { #SPTChange added limit for ammo
+			module = extra_ammo_storage
+			count < 2
+		}
+		module_count_limit = {
+			module = sloped_armor
+			count < 2
+		}
+		module_count_limit = {
+			category = tank_radio_module
+			count < 2
+		}
+		module_count_limit = {
+			category = tank_secondary_turret
+			count < 2
+		}
+		module_count_limit = {
+			module = amphibious_drive
+			count < 2
+		}
+
+		module_count_limit = {
+			module = wet_ammo_storage
+			count < 2
+		}
+
+		module_count_limit = {
+			module = squeezebore_adaptor
+			count < 2
+		}
+
+		module_count_limit = {
+			module = armor_skirts
+			count < 2
+		}
+
+		module_count_limit = {
+			module = dozer_blade
+			count < 2
+		}
+
+		module_count_limit = {
+			module = easy_maintenance
+			count < 2
+		}
+		module_count_limit = {
+			module = auto_loader
+			count < 2
+		}
+		module_count_limit = {
+			module = stabilizer
+			count < 2
+		}
 
 		default_modules = {
 			main_armament_slot = empty
@@ -91,7 +152,7 @@ equipments = {
 		maximum_speed = 9
 		defense = 3
 		breakthrough = 2
-		hardness = 0.6
+		hardness = 0.8
 		armor_value = 6
 		
 		scaled_by_reliability = {
