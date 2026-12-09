@@ -7,6 +7,10 @@
  - halved airbase size
  - made armored cars designeable. Unlocked from light tank chassis research, can use light tank guns and tank modules
  - light tanks use mechanized terrain mods, armored cars motorized tarrain buffs (effectively slight buffs to attack in bad terrain)
+ - Militia stats nerfed further
+   - Soft attack: -10% -> -20%
+   - Breakthrough: -10% -> -20%
+   - Defense: -15% -> -25%
 
 #### No Asia
  - United Kingdom
