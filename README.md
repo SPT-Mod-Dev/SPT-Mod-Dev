@@ -6,8 +6,9 @@
  - Mastery from training reverted to vanilla
  - halved airbase size
  - made armored cars designeable. Unlocked from light tank chassis research, can use light tank guns and tank modules
- - light tanks use mechanized terrain mods, armored cars motorized tarrain buffs (effectively slight buffs to attack in bad terrain)
- - Militia stats nerfed further
+ - stronghold networks are now 6k base with 6k additional per controlled
+ - light tanks use mechanized terrain mods, armored cars motorized terrain buffs (effectively slight buffs to attack in bad terrain)
+ - Militia stats nerfed further. Irregulars in comparison have 5% more attack, 5% less defense/breakthrough
    - Soft attack: -10% -> -20%
    - Breakthrough: -10% -> -20%
    - Defense: -15% -> -25%
