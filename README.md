@@ -4,18 +4,51 @@
 
 #### General
  - Mastery from training reverted to vanilla
- - halved airbase size
- - made armored cars designeable. Unlocked from light tank chassis research, can use light tank guns and tank modules
- - light tanks use mechanized terrain mods, armored cars motorized tarrain buffs (effectively slight buffs to attack in bad terrain)
+ - Halved airbase size
+ - Made armored cars designable. Unlocked from light tank chassis research, can use light tank guns and tank modules
+ - Light tanks use mechanized terrain modifiers, armored cars use motorized terrain modifiers (effectively slight buffs to attack in bad terrain)
  - Militia stats nerfed further
-   - Soft attack: -10% -> -20%
-   - Breakthrough: -10% -> -20%
-   - Defense: -15% -> -25%
+    - Soft attack: -10% -> -20%
+    - Breakthrough: -10% -> -20%
+    - Defense: -15% -> -25%
+ - Irregulars stats nerfed further
+    - Soft attack: -15% -> -25%
+    - Breakthrough: -15% -> -25%
+    - Defense: -20% -> -30%
+    - Hills
+        - Attack: +15% -> +10%
+        - Defense: +5% -> 0%
+    - Mountain
+        - Attack: +15% -> +10%
+        - Defense: +5% -> 0%
+    - Forest
+        - Attack: +15% -> 0%
+        - Defense: +5% -> 0%
+    - Desert
+        - Attack: +25% -> +15%
+        - Defense: +10% -> +5%
+
+### France
+ - Shortened the following focuses to 35 days:
+    - 'Develop the Metropole'
+    - 'Develop the Colonies'
+    - 'Invest in Algerian France'
+    - 'Invest in West Africa'
+    - 'Invest in Syria'
+ - Added back the 'Military Factories' focus
+ - The 'Invest in ...' focuses
+    - Building slots: 2 -> 3
+    - Reduces the focus time of the 'Industrial Expansion', 'Colonial Industry' and 'Military Factories' focuses
+ - The 'Industrial Expansion', 'Colonial Industry' and 'Military Factories' focuses
+    - Factories: 2 -> 3
+    - Effective change if you do all the 'Invest in ...' focuses
+        - Civilian Factories: 12 -> 18
+        - Military Factories: 8 -> 12
 
 #### No Asia
  - United Kingdom
     - US Lend Lease Act event
-        - Now doubles the special forces cap (from 14 x 36 width to 28 x 36 width)
+        - Now doubles the special forces cap (from 14 x 36 widths to 28 x 36 widths)
         - Adds 1 research slot
         - Gives more resources
         - Adds 1000 convoys
