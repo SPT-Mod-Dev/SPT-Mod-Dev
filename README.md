@@ -12,6 +12,7 @@
     - Breakthrough: -10% -> -20%
     - Defense: -15% -> -25%
  - Irregulars stats nerfed further
+    - Guns per battalion: 80 -> 90
     - Soft attack: -15% -> -25%
     - Breakthrough: -15% -> -25%
     - Defense: -20% -> -30%
@@ -27,6 +28,26 @@
     - Desert
         - Attack: +25% -> +15%
         - Defense: +10% -> +5%
+ - Strategic bomber modules nerfed
+    - 4x and 6x engines: +12 ic across all tech levels compared to vanilla
+    - 4x and 6x jet engines: +24 ic across all tech levels compared to vanilla
+    - Large bomb bays
+        - IC: 9 -> 10
+        - Strategic bombing: 15 -> 12
+    - Earthshaker bomb release mechanism
+        - IC: 9 -> 10
+        - Strategic bombing: 15 -> 14
+
+### Doctrines
+ - Air Doctrines
+    - Strategic Destruction
+        - Interception mission efficiency: +20% -> +15%
+    - Homeland Defense
+        - Interception mission efficiency: +15% -> +10%
+    - Airspace Dominance
+        - Air superiority mission efficiency: +10% -> +15%
+    - Heavy Interceptors
+        - Interception mission efficiency: +10% -> +5%
 
 ### France
  - Shortened the following focuses to 35 days:
