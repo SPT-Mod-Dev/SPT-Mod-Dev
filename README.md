@@ -7,6 +7,7 @@
  - Halved airbase size
  - Made armored cars designable. Unlocked from light tank chassis research, can use light tank guns and tank modules
  - Light tanks use mechanized terrain modifiers, armored cars use motorized terrain modifiers (effectively slight buffs to attack in bad terrain)
+ - Flan's protection racket is now removed when barb starts
  - Militia stats nerfed further
     - Soft attack: -10% -> -20%
     - Breakthrough: -10% -> -20%
