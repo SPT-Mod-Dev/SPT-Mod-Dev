@@ -3,7 +3,7 @@ characters={
 	###    COUNTRY LEADERS                                   ### #Cleanup
 	### ==================================================== ###
 
-	ROM_gheorghe_tatarescu={
+	ROM_gheorghe_tatarescu={ 
 		name=ROM_gheorghe_tatarescu
 		portraits={
 			civilian={
@@ -126,13 +126,21 @@ characters={
 						has_government = fascism 
 						has_government = communism 
 					}
-				} 
+				}
+				NOT = {
+					has_country_leader = {
+						character = ROM_constantin_bratianu
+						ruling_only = yes
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "Man the Guns"
+					}
 					NOT = {
-						has_country_leader = {
-							character = ROM_constantin_bratianu
-							ruling_only = yes
-						}
-					}				
+						has_autonomy_state = autonomy_supervised_state
+					}
+				}
 			}
 			cost = 150
 			traits = { ROM_veteran_liberal_trait }
@@ -213,6 +221,11 @@ characters={
 				original_tag = ROM
 			}
 			cost = 100
+			available = {
+				NOT = {
+					has_character_flag = ROM_advisor_may_die_tt
+				}
+			}
 			traits = {
 				ROM_regionalist_integrator
 			}
@@ -231,6 +244,15 @@ characters={
 			idea_token = ROM_virgil_madgearu
 			allowed = {
 				original_tag = ROM
+			}
+			available = {
+				NOT = {
+					OR = {
+						has_government = fascism
+						has_government = communism
+					}
+					has_character_flag = ROM_advisor_may_die_tt
+				}				
 			}
 			cost = 150
 			traits = {
@@ -252,6 +274,15 @@ characters={
 			allowed = {
 				original_tag = ROM
 			}
+			available = {
+				NOT = {
+					OR = {
+						has_government = fascism
+						has_government = communism
+					}
+					has_character_flag = ROM_advisor_may_die_tt
+				}				
+			}			
 			cost = 150
 			traits = {
 				ROM_cultural_colossus
@@ -556,6 +587,11 @@ characters={
 				allowed = {
 					original_tag = ROM
 				}
+				available = {
+					NOT = {
+						has_character_flag = ROM_advisor_may_die_tt
+					}
+				}				
 				traits = {
 					silent_workhorse 
 				}
@@ -711,6 +747,11 @@ characters={
 		advisor = {
 			slot = political_advisor
 			idea_token = ROM_mihail_manoilescu
+			available = {
+				NOT = {
+					has_government = communism
+				}
+			}
 			allowed = { original_tag = ROM }
 			cost = 150
 			traits = { ROM_corporatist_economist }
@@ -755,6 +796,7 @@ characters={
 			available = {
 				NOT = {
 					has_government = communism
+					has_character_flag = ROM_advisor_may_die_tt				
 				}
 				OR = {
 					has_completed_focus = ROM_expand_clerical_authority
@@ -916,6 +958,11 @@ characters={
 						has_country_flag = ROM_armand_calinescu_assassinated
 					}
 				}
+				available = {
+					NOT = {
+						has_character_flag = ROM_advisor_may_die_tt
+					}
+				}				
 				slot = political_advisor
 				idea_token = ROM_armand_calinescu
 				allowed = {
@@ -926,42 +973,42 @@ characters={
 				}
 			}
 	
+			# country_leader={
+			# 	ideology=centrism
+			# 	expire="1965.1.1.1"
+			# 	id=-1
+			# }
+		}
+		instance = {
+			allowed = {
+				NOT = { has_dlc = "To The Bitter End" }
+			}
+			name=ROM_armand_calinescu
+			portraits={
+				civilian={
+					large="GFX_Portrait_romania_armand_calinescu"
+				}
+				army={
+					small="GFX_idea_ROM_armand_calinescu"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_armand_calinescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					prince_of_terror 
+				}
+			}
+	
 			country_leader={
 				ideology=centrism
 				expire="1965.1.1.1"
 				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "To The Bitter End" }
-			}
-		name=ROM_armand_calinescu
-		portraits={
-			civilian={
-				large="GFX_Portrait_romania_armand_calinescu"
-			}
-			army={
-				small="GFX_idea_ROM_armand_calinescu"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = ROM_armand_calinescu
-			allowed = {
-				original_tag = ROM
-			}
-			traits = {
-				prince_of_terror 
-			}
-		}
-
-		country_leader={
-			ideology=centrism
-			expire="1965.1.1.1"
-			id=-1
-		}
-	}
 	}
 
 	ROM_octavian_goga={
@@ -1008,19 +1055,19 @@ characters={
 					has_dlc = "To The Bitter End"
 				}
 			}
-		name=ROM_octavian_goga
-		portraits={
-			civilian={
-				large="GFX_Portrait_romania_octavian_goga"
+			name=ROM_octavian_goga
+			portraits={
+				civilian={
+					large="GFX_Portrait_romania_octavian_goga"
+				}
+			}
+			country_leader={
+				ideology=fascism_ideology
+				traits={ anti_democrat }
+				expire="1965.1.1.1"
+				id=-1
 			}
 		}
-		country_leader={
-			ideology=fascism_ideology
-			traits={ anti_democrat }
-			expire="1965.1.1.1"
-			id=-1
-		}
-	}
 	}
 
 	ROM_lucretiu_patrascanu = {
@@ -1179,14 +1226,14 @@ characters={
 				}
 				traits = {
 					ROM_agrarian_revolutionary
+				}
 			}
-		}
-		country_leader={
+			country_leader={
 				ideology=marxism
-			expire="1965.1.1.1"
-			id=-1
+				expire="1965.1.1.1"
+				id=-1
 				traits = { ROM_agrarian_revolutionary }
-	}
+			}
 		}
 	}
 
@@ -1251,6 +1298,7 @@ characters={
 			available  = {
 				has_intelligence_agency  = yes
 				NOT = {
+					has_character_flag = ROM_advisor_may_die_tt				
 					has_government = fascism
 					has_idea = ROM_eugen_cristescu
 				}
@@ -1980,7 +2028,7 @@ characters={
 		}
 
 		corps_commander={
-			traits={ infantry_expert }
+			traits={ infantry_officer }
 			skill=3
 			attack_skill=3
 			defense_skill=2
@@ -2066,25 +2114,25 @@ characters={
 					has_dlc = "To The Bitter End"
 				}
 			}
-		name=ROM_ion_antonescu
-		portraits={
-			army={
-				small="GFX_idea_ROM_ion_antonescu"
-				large="GFX_Portrait_romania_ion_antonescu"
+			name=ROM_ion_antonescu
+			portraits={
+				army={
+					small="GFX_idea_ROM_ion_antonescu"
+					large="GFX_Portrait_romania_ion_antonescu"
+				}
+				civilian={
+					large="GFX_Portrait_romania_ion_antonescu"
+				}
 			}
-			civilian={
-				large="GFX_Portrait_romania_ion_antonescu"
-			}
-		}
-		advisor={
-			slot = army_chief
-			idea_token = ROM_ion_antonescu
-			allowed = {
-				original_tag = ROM
-			}
-			traits = {
-				army_chief_offensive_2
-			}
+			advisor={
+				slot = army_chief
+				idea_token = ROM_ion_antonescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					army_chief_offensive_2
+				}
 
 				available = {
 					NOT = {
@@ -2092,21 +2140,21 @@ characters={
 					}
 				}
 
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
 			}
-		}
 			corps_commander={
 				traits={ organizer skilled_staffer }
-			skill=4
-			attack_skill=4
-			defense_skill=4
-			planning_skill=2
-			logistics_skill=3
-			legacy_id=-1
+				skill=4
+				attack_skill=4
+				defense_skill=4
+				planning_skill=2
+				logistics_skill=3
+				legacy_id=-1
+			}
 		}
-	}
 	}
 
 	ROM_grigore_georgescu = {
@@ -2613,7 +2661,7 @@ characters={
 			traits = {
 				army_cavalry_2
 			}
-		}
+		}		
 	}
 
 	ROM_peoples_defense_council_recovery = {
@@ -2693,9 +2741,9 @@ characters={
 			traits = { scientist_trait_armored_specialist }
 			skills = {
 				specialization_land = 2
-					}
-				}
 			}
+		}
+	}
 
 	ROM_horia_hulubei = {
 		name = ROM_horia_hulubei
