@@ -1,58 +1,58 @@
-convoy_escort = {
-    track = screens
-    name = SUBDOCTRINE_SCREEN_CONVOY_ESCORT
-    description = SUBDOCTRINE_SCREEN_CONVOY_ESCORT_DESC
-    icon = GFX_doctrine_convoy_sailing_medium
-
-    xp_cost = 100
-    xp_type = navy
-
-    available = {
-        always = yes
-    }
-
-    ai_will_do = { 
-        base = 1
-        modifier = {
-            factor = 95
-            original_tag = ENG
-        }
-    }
-
-    # EFFECTS
-    convoy_escort_efficiency = 0.10
-    convoy_retreat_speed = 0.10
-
-    rewards = {
-		anti_submarine_sweep_training = {
-			destroyer = {
-				sub_detection = 0.10
-			}
-		}
-        escort_reclassification = {
-            destroyer = {
-				max_organisation = 10
-            }
-        }
-		sweeping_duty = {
-			mines_sweeping_by_fleets_factor = 0.15
-		}
-        creeping_attack = {
-            destroyer = {
-				sub_detection = 0.10
-				lg_attack = 0.05
-            }
-        }
-        as_below_so_above = {
-            destroyer = {
-				anti_air_attack = 0.15
-            }
-        }
-    }
-}
-
-
 # SPTchange - disabled rarely used doctrines to make doctrines easier to balance overall
+# convoy_escort = {
+#     track = screens
+#     name = SUBDOCTRINE_SCREEN_CONVOY_ESCORT
+#     description = SUBDOCTRINE_SCREEN_CONVOY_ESCORT_DESC
+#     icon = GFX_doctrine_convoy_sailing_medium
+
+#     xp_cost = 100
+#     xp_type = navy
+
+#     available = {
+#         always = yes
+#     }
+
+#     ai_will_do = { 
+#         base = 1
+#         modifier = {
+#             factor = 95
+#             original_tag = ENG
+#         }
+#     }
+
+#     # EFFECTS
+#     convoy_escort_efficiency = 0.10
+#     convoy_retreat_speed = 0.10
+
+#     rewards = {
+# 		anti_submarine_sweep_training = {
+# 			destroyer = {
+# 				sub_detection = 0.10
+# 			}
+# 		}
+#         escort_reclassification = {
+#             destroyer = {
+# 				max_organisation = 10
+#             }
+#         }
+# 		sweeping_duty = {
+# 			mines_sweeping_by_fleets_factor = 0.15
+# 		}
+#         creeping_attack = {
+#             destroyer = {
+# 				sub_detection = 0.10
+# 				lg_attack = 0.05
+#             }
+#         }
+#         as_below_so_above = {
+#             destroyer = {
+# 				anti_air_attack = 0.15
+#             }
+#         }
+#     }
+# }
+
+
 # support_integrated_operations = {
 #     track = screens
 #     name = SUBDOCTRINE_SCREEN_INTEGRATED_OPERATIONS
@@ -115,67 +115,67 @@ convoy_escort = {
 #     }
 # }
 
-# hunter_killers = {
-#     track = screens
-#     name = SUBDOCTRINE_SCREEN_HUNTER_KILLERS
-#     description = SUBDOCTRINE_SCREEN_HUNTER_KILLERS_DESC
-#     icon = GFX_doctrine_hunter_killer_groups_medium
+hunter_killers = {
+    track = screens
+    name = SUBDOCTRINE_SCREEN_HUNTER_KILLERS
+    description = SUBDOCTRINE_SCREEN_HUNTER_KILLERS_DESC
+    icon = GFX_doctrine_hunter_killer_groups_medium
 
-#     xp_cost = 100
-#     xp_type = navy
+    xp_cost = 100
+    xp_type = navy
 
-#     available = {
+    available = {
     
-#     }
+    }
 
-#     visible = {
-#         has_dlc = "No Compromise, No Surrender"
-#     }
-#     ai_will_do = { 
-#         base = 1
-#         modifier = {
-#             factor = 95
-#             OR = {
-#                 original_tag = FRA
-#                 original_tag = SOV
-#             }
-#         }
-#     }
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 95
+            OR = {
+                original_tag = FRA
+                original_tag = SOV
+            }
+        }
+    }
 
-#     # EFFECTS
-#     naval_coordination = 0.10 
+    # EFFECTS
+    naval_coordination = 0.10 
     
-#     rewards = {
-# 		search_and_destroy = {
-# 			destroyer = {
-# 				sub_detection = 0.2
-# 			}
-# 		}
-# 		flotilla_leader = {
-# 			carrier = {
-# 				carrier_sub_detection = 0.15
-# 			}
-# 		}
-# 		group_operations = {
-# 			destroyer = {
-# 				sub_attack = 0.10
-# 			}
-# 		}
-#         combat_readiness = {
-#             carrier = {
-# 				max_organisation = 15
-#             }
-#         }
-# 		escort_group_patrols = {
-# 			carrier = {
-# 				patrol_coordination = 0.20
-# 			}
-# 			destroyer = {
-# 				patrol_coordination = 0.20
-# 			}
-# 		}
-#     }
-# }
+    rewards = {
+		search_and_destroy = {
+			destroyer = {
+				sub_detection = 0.2
+			}
+		}
+		flotilla_leader = {
+			carrier = {
+				carrier_sub_detection = 0.15
+			}
+		}
+		group_operations = {
+			destroyer = {
+				sub_attack = 0.2
+			}
+		}
+        combat_readiness = {
+            carrier = {
+				max_organisation = 15
+            }
+        }
+		escort_group_patrols = {
+			carrier = {
+				patrol_coordination = 0.20
+			}
+			destroyer = {
+				patrol_coordination = 0.20
+			}
+		}
+    }
+}
 
 torpedo_primacy = {
     track = screens
@@ -295,7 +295,7 @@ anti_aircraft_cruisers = {
     			armor_value = 0.1
             }
             destroyer = {
-    			max_strength = 0.1
+    			max_strength_factor = 0.1
     			max_organisation = 20
             }
         }

@@ -3,6 +3,9 @@
 ### 4.4.3
 
 #### General
+ - Integrated patch 1.20.2
+    - Major differences
+        - Kept air modules as before
  - Mastery from training reverted to vanilla
  - Halved airbase size
  - Made armored cars designable. Unlocked from light tank chassis research, can use light tank guns and tank modules
@@ -49,6 +52,8 @@
         - Air superiority mission efficiency: +10% -> +15%
     - Heavy Interceptors
         - Interception mission efficiency: +10% -> +5%
+ - Navy Doctrines
+    - Removed 'Convoy Escort' and added 'Hunter Killer Groups' instead
 
 ### France
  - Shortened the following focuses to 35 days:

@@ -289,23 +289,23 @@ technologies = {
 			}
 
 			modifier = {
-				factor = 0
-				original_tag = GER
-				date < "1940.2.1"
+				factor = 5
+				is_major = yes
+				date > 1940.6.1
 			}
 
 			modifier = {
-				factor = 1.2
+				factor = 2
 				date > "1941.1.1"
 			}
 			
 			modifier = {
-				factor = 1.2
+				factor = 2
 				date > "1942.1.1"
 			}
 			
 			modifier = {
-				factor = 1.2
+				factor = 2
 				date > "1943.1.1"
 			}
 			
@@ -543,27 +543,26 @@ technologies = {
 			factor = 1
 			
 			modifier = {
-				factor = 1.2
+				factor = 2
 				is_major = yes
-				date > "1936.1.1"
+				date > 1936.1.1
 			}
 			modifier = {
 				has_deployed_air_force_size = {
 					size > 500
 					type = tactical_bomber
 				}
-				factor = 2
+				factor = 10
 			}
 			modifier = {
-				factor = 1.2
-				is_major = yes
-				date > "1938.1.1"
+				factor = 2
+				date > 1939.1.1
 			}
 			
 			modifier = {
 				factor = 5
 				is_major = yes
-				date > "1940.1.1"
+				date > 1940.1.1
 			}
 		}
 	}
@@ -627,6 +626,11 @@ technologies = {
 				factor = 5
 				is_major = yes
 				date > "1944.1.1"
+			}
+
+			modifier = {
+				factor = 10
+				tag = ENG
 			}
 		}
 	}
@@ -875,13 +879,20 @@ technologies = {
 			factor = 1
 			
 			modifier = {
+				OR = {
+					original_tag = ENG
+					original_tag = USA
+				}
 				factor = 5
-				tag = ENG
 			}
 			
 			modifier = {
+				OR = {
+					original_tag = ENG
+					original_tag = USA
+				}
+				date > 1941.6.1
 				factor = 5
-				tag = USA
 			}
 		}
 	}
@@ -1110,6 +1121,10 @@ technologies = {
 					has_tech = iw_large_airframe
 				}
 				factor = 5
+			}
+			modifier = {
+				tag = SOV
+				factor = 0.5
 			}
 		}
 	}
@@ -1359,20 +1374,29 @@ technologies = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				date > "1937.1.1"
-				factor = 1.5
-			}
-			modifier = {
-				date > "1938.1.1"
-				factor = 1.5
-			}
-			modifier = {
 				date > "1939.1.1"
+				factor = 1.5
+			}
+			modifier = {
+				date > "1940.1.1"
 				factor = 3
 			}
 			modifier = {
-				has_War = yes
+				date > "1941.1.1"
 				factor = 3
+			}
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+			modifier = {
+				OR = {
+					tag = USA
+					tag = GER
+					tag = SOV
+					tag = ENG
+				}
+				factor = 4
 			}
 		}
 	}
@@ -1419,8 +1443,9 @@ technologies = {
 				OR = {
 					tag = USA
 					tag = GER
+					tag = SOV
 				}
-				factor = 3
+				factor = 5
 			}
 		}
 	}
@@ -1769,13 +1794,21 @@ technologies = {
 			factor = 3
 			modifier = {
 				is_major = yes
-				factor = 8
-				date > "1940.6.1"
+				factor = 5
+				date > 1940.1.1
+			}
+			modifier = {
+				OR = {
+					original_tag = ENG
+					original_tag = USA
+				}
+				date > 1940.6.1
+				factor = 2
 			}
 			modifier = {
 				factor = 0
 				original_tag = GER
-				date < "1940.12.1"
+				date < 1940.6.1
 			}
 			modifier = {
 				num_of_military_factories < 10
@@ -1783,16 +1816,16 @@ technologies = {
 			}
 			
 			modifier = {
-				date > "1941.1.1"
+				date > 1941.1.1
 				factor = 2
 			}
 			modifier = {
-				date > "1942.1.1"
+				date > 1941.6.1
 				factor = 2
 			}
 			modifier = {
-				date > "1943.1.1"
-				factor = 3
+				date > 1942.1.1
+				factor = 5
 			}
 		}
 	}

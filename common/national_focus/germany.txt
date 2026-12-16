@@ -4677,6 +4677,20 @@ focus_tree = {
 				GER_military_org_loss_when_moving = -0.1
 				tooltip = org_loss_when_moving_tt
 			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = GER_modify_blitzkrieg_modifier_tt
+			effect_tooltip = {
+				add_to_variable = {
+					GER_blitzkrieg_army_armor_attack_factor = 0.05
+					tooltip = army_armor_attack_factor_tt
+				}
+				add_to_variable = {
+					GER_blitzkrieg_ground_attack_factor = 0.1
+					tooltip = ground_attack_factor_tt
+				}
+			}
 		}
 	}
 	
@@ -4781,19 +4795,6 @@ focus_tree = {
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
-			custom_effect_tooltip = GER_modify_blitzkrieg_modifier_tt
-			effect_tooltip = {
-				add_to_variable = { 
-					GER_blitzkrieg_army_armor_speed_factor = 0.05
-					tooltip = army_armor_speed_factor_tt
-				}
-				add_to_variable = { 
-					GER_blitzkrieg_army_armor_attack_factor = 0.05
-					tooltip = army_armor_attack_factor_tt
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
 
 			if = {
 				limit = {
@@ -31102,6 +31103,7 @@ focus_tree = {
 						}
 				LIT = {
 					has_war = no
+					has_civil_war = no
 						is_subject = no
 					NOT = { is_in_faction_with = SOV }
 					}
@@ -31130,7 +31132,7 @@ focus_tree = {
 					is_in_faction_with = SOV
 					}
 				}
-			LAT = {
+			LIT = {
 				OR = {
 					exists = no
 					is_guaranteed_by = ROOT
@@ -34472,6 +34474,19 @@ focus_tree = {
 						state = 1067 
 						state = 1068 
 						state = 1069 
+						state = 1076
+						state = 1077
+						state = 1078
+						state = 1047
+						state = 1048
+						state = 1049
+						state = 1050
+						state = 1051
+						state = 1052
+						state = 1053
+						state = 1054
+						state = 1057
+						state = 1058
 					}
 					NOT = {
 						is_claimed_by = ROOT

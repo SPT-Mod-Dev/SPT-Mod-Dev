@@ -25,6 +25,10 @@ fire_concentration = {
             factor = 75
             original_tag = FRA
         }   
+		modifier = {
+            add = 50
+            original_tag = ROM
+        }
     }
 
      # EFFECTS
@@ -139,7 +143,13 @@ anti_tank_frontline = {
         always = yes
     }
 
-    ai_will_do = { base = 0 }
+    ai_will_do = {
+        base = 0
+        modifier = {
+            add = 50
+            original_tag = ROM
+        }
+    }
 
      # EFFECTS
      
@@ -434,6 +444,9 @@ mobile_recon_and_assault = {
 			mot_fire_support = {
                 max_organisation = 10		
                 soft_attack = 0.1		
+			}
+            logistics_company = {
+                supply_consumption_factor = -0.05
 			}
         }
         long_range_reconnaissance = {
