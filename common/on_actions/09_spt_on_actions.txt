@@ -1417,6 +1417,20 @@ on_actions = {
         			add_timed_idea = { idea = SPT_USA_total_mob_timer days = 180 }
     			}
 			}
+			# Remove coastal protection idea when barb starts
+			if = {
+				limit = {
+					GER = {
+						has_war_with = SOV
+					}
+				}
+				every_country = {
+					limit = {
+						is_playable_country = yes
+					}
+					remove_ideas = spt_coastal_protection
+				}
+			}
 		}
 	}
 	on_peace = {

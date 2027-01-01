@@ -1,5 +1,85 @@
 # Saving Private Tryin' Historical MP Full Changelog
 
+### 4.4.3
+
+#### General
+ - Integrated patch 1.20.2
+    - Major differences
+        - Kept air modules as before
+ - Mastery from training reverted to vanilla
+ - Halved airbase size
+ - Made armored cars designable. Unlocked from light tank chassis research, can use light tank guns and tank modules
+ - Light tanks use mechanized terrain modifiers, armored cars use motorized terrain modifiers (effectively slight buffs to attack in bad terrain)
+ - Flan's protection racket is now removed when barb starts
+ - Militia stats nerfed further
+    - Soft attack: -10% -> -20%
+    - Breakthrough: -10% -> -20%
+    - Defense: -15% -> -25%
+ - Irregulars stats nerfed further
+    - Guns per battalion: 80 -> 90
+    - Soft attack: -15% -> -25%
+    - Breakthrough: -15% -> -25%
+    - Defense: -20% -> -30%
+    - Hills
+        - Attack: +15% -> +10%
+        - Defense: +5% -> 0%
+    - Mountain
+        - Attack: +15% -> +10%
+        - Defense: +5% -> 0%
+    - Forest
+        - Attack: +15% -> 0%
+        - Defense: +5% -> 0%
+    - Desert
+        - Attack: +25% -> +15%
+        - Defense: +10% -> +5%
+ - Strategic bomber modules nerfed
+    - 4x and 6x engines: +12 ic across all tech levels compared to vanilla
+    - 4x and 6x jet engines: +24 ic across all tech levels compared to vanilla
+    - Large bomb bays
+        - IC: 9 -> 10
+        - Strategic bombing: 15 -> 12
+    - Earthshaker bomb release mechanism
+        - IC: 9 -> 10
+        - Strategic bombing: 15 -> 14
+
+### Doctrines
+ - Air Doctrines
+    - Strategic Destruction
+        - Interception mission efficiency: +20% -> +15%
+    - Homeland Defense
+        - Interception mission efficiency: +15% -> +10%
+    - Airspace Dominance
+        - Air superiority mission efficiency: +10% -> +15%
+    - Heavy Interceptors
+        - Interception mission efficiency: +10% -> +5%
+ - Navy Doctrines
+    - Removed 'Convoy Escort' and added 'Hunter Killer Groups' instead
+
+### France
+ - Shortened the following focuses to 35 days:
+    - 'Develop the Metropole'
+    - 'Develop the Colonies'
+    - 'Invest in Algerian France'
+    - 'Invest in West Africa'
+    - 'Invest in Syria'
+ - Added back the 'Military Factories' focus
+ - The 'Invest in ...' focuses
+    - Building slots: 2 -> 3
+    - Reduces the focus time of the 'Industrial Expansion', 'Colonial Industry' and 'Military Factories' focuses
+ - The 'Industrial Expansion', 'Colonial Industry' and 'Military Factories' focuses
+    - Factories: 2 -> 3
+    - Effective change if you do all the 'Invest in ...' focuses
+        - Civilian Factories: 12 -> 18
+        - Military Factories: 8 -> 12
+
+#### No Asia
+ - United Kingdom
+    - US Lend Lease Act event
+        - Now doubles the special forces cap (from 14 x 36 widths to 28 x 36 widths)
+        - Adds 1 research slot
+        - Gives more resources
+        - Adds 1000 convoys
+
 ### 4.4.2
 
 #### General

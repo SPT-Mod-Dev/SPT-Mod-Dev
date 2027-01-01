@@ -426,6 +426,34 @@ ideas = {
 				war_support_factor = 0.1
 			}
 		}
+		ROM_king_michael_chained_spirit = {
+			picture = ROM_figurehead_king_michael
+			name = ROM_figurehead_king_michael
+			
+			allowed = {
+				original_tag = ROM
+			}
+			
+			modifier = {
+				stability_factor = 0.15
+				democratic_drift = 0.03
+				offensive_war_stability_factor = -0.05
+			}
+		}
+		ROM_king_nicholas_spirit = {
+			picture = ROM_figurehead_king_nicholas
+			
+			allowed = {
+				original_tag = ROM
+			}
+			
+			modifier = {
+				fascism_drift = 0.03
+				political_power_factor = 0.05
+				stability_factor = -0.05
+				war_support_factor = 0.05
+			}
+		}		
 		ROM_the_sentinels = {
 
 			picture = ROM_the_sentinel_of_the_motherland
@@ -3322,9 +3350,14 @@ ideas = {
 			allowed = { original_TAG = ROM }
 			research_bonus = { artillery = 0.15 }
 			visible = {
-				NOT = {
-					has_idea = ROM_max_auschnitt
-			}
+				OR = {
+					NOT = {
+						has_dlc = "To The Bitter End"
+					}
+					NOT = {
+						has_idea = ROM_max_auschnitt
+					}
+				}
 			}
 			traits = { artillery_manufacturer }
 		}

@@ -8193,6 +8193,12 @@ form_arabia_category = {
 				original_tag = RIF
 			}
 			NOT = { has_global_flag = form_arabia_flag }
+			NOT = {
+				AND = {
+					original_tag = IRQ
+					has_completed_focus = IRQ_promote_kurdish_culture
+				}
+			}
 		}
 
 		highlight_states = { 
@@ -8245,7 +8251,14 @@ form_arabia_category = {
 
 		complete_effect = {
 
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = IRQ_hashemite_arab_federation }
+					NOT = { has_cosmetic_tag = IRQ_hashemite_caliphate }
+					NOT = { has_cosmetic_tag = IRQ_united_arab_republic }
+				}
 			set_cosmetic_tag = ARA_UNIFIED
+			}
 			
 			# Saudi Arabia
 			custom_effect_tooltip = form_country_saudi_coring_states_tt

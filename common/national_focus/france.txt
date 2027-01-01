@@ -143,7 +143,7 @@
 			prerequisite = { focus = FRA_devalue_the_franc }
 			mutually_exclusive = { }
 			relative_position_id = FRA_devalue_the_franc
-			cost = 10
+			cost = 5 #SPTchange
 	
 			ai_will_do = {
 				factor = 1
@@ -256,10 +256,10 @@
 					is_controlled_by = ROOT
 					has_state_flag = FRA_industrial_expansion_target
 				}
-				add_extra_state_shared_building_slots = 2 # SPTchange
+				add_extra_state_shared_building_slots = 3 # SPTchange
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3 # SPTchange
 					instant_build = yes
 				}
 			}
@@ -267,16 +267,16 @@
 
 		search_filters = {  FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-			custom_effect_tooltip = FRA_industrial_expansion_effect_tt
+			custom_effect_tooltip = SPT_FRA_industrial_expansion_effect_tt # SPTchange
 			every_owned_state = {
 				limit = {
 					is_controlled_by = ROOT
 					has_state_flag = FRA_industrial_expansion_target
 				}
-				add_extra_state_shared_building_slots = 2 # SPTchange
+				add_extra_state_shared_building_slots = 3 # SPTchange
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3 # SPTchange
 					instant_build = yes
 				}
 			}
@@ -310,10 +310,10 @@
 						has_state_flag = FRA_colonial_industry_target
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3 # SPTchange
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3 # SPTchange
 					instant_build = yes
 				}
 			}
@@ -321,7 +321,7 @@
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-			custom_effect_tooltip = FRA_military_factories_effect_tt
+			custom_effect_tooltip = SPT_FRA_military_factories_effect_tt # SPTchange
 			every_owned_state = {
 				limit = {
 					is_controlled_by = ROOT
@@ -330,10 +330,10 @@
 						has_state_flag = FRA_colonial_industry_target
 					}
 				}
-				add_extra_state_shared_building_slots = 2 #States already got 2 building slots and 2 civs in previous focuses, so let's just add 2 more slots and mils here
+				add_extra_state_shared_building_slots = 3 # SPTchange
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3 # SPTchange
 					instant_build = yes
 				}
 			}				
@@ -366,7 +366,7 @@
 		}
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5 #SPTchange
 		ai_will_do = {
 			factor = 0.2
 		}
@@ -392,7 +392,7 @@
 						has_state_flag = FRA_colonial_industry_target
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3 # SPTchange 2 -> 3
 			}
 		}
 
@@ -411,7 +411,7 @@
 					}
 					is_owned_or_subject_trigger = yes	
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3 # SPTchange 2 -> 3
 				set_state_flag = FRA_industrial_expansion_target
 				set_state_flag = FRA_colonial_industry_target
 				random_neighbor_state = {
@@ -427,10 +427,21 @@
 							has_state_flag = FRA_colonial_industry_target
 						}		
 					}
-					add_extra_state_shared_building_slots = 2
+					add_extra_state_shared_building_slots = 3 # SPTchange 2 -> 3
 					set_state_flag = FRA_industrial_expansion_target
 					set_state_flag = FRA_colonial_industry_target
 				}
+			}
+			# SPTchange
+			custom_effect_tooltip = generic_skip_one_line_tt
+			reduce_focus_completion_cost = {
+				focus = { FRA_colonial_industry FRA_military_factories }
+				cost = 7
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			reduce_focus_completion_cost = {
+				focus = { FRA_industrial_expansion }
+				cost = 14
 			}
 		}
 	}	
@@ -443,7 +454,7 @@
 		prerequisite = { focus = FRA_devalue_the_franc }
 		mutually_exclusive = { }
 		relative_position_id = FRA_devalue_the_franc
-		cost = 10
+		cost = 5 #SPTchange
 
 		ai_will_do = {
 			factor = 1
@@ -479,13 +490,13 @@
 	focus = {
 		id = FRA_invest_in_west_africa
 		icon = GFX_focus_generic_industry_1
-		x = 0
+		x = -1
 		y = 1
 		
 		prerequisite = {focus = FRA_invest_in_the_colonies }
 		mutually_exclusive = { }
 		relative_position_id = FRA_invest_in_the_colonies
-		cost = 10
+		cost = 5 #SPTchange
 
 		ai_will_do = {
 			factor = 1
@@ -526,8 +537,14 @@
 						has_state_flag = FRA_colonial_industry_target
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3 # SPTchange 2 -> 3
 				set_state_flag = FRA_colonial_industry_target
+			}
+			# SPTchange
+			custom_effect_tooltip = generic_skip_one_line_tt
+			reduce_focus_completion_cost = {
+				focus = { FRA_colonial_industry FRA_military_factories }
+				cost = 7
 			}
 		}
 	}
@@ -633,13 +650,13 @@
 	focus = {
 		id = FRA_invest_in_syria
 		icon = GFX_focus_generic_industry_1
-		x = 2
+		x = 1
 		y = 1
 		
 		prerequisite = {focus = FRA_invest_in_the_colonies }
 		mutually_exclusive = { }
 		relative_position_id = FRA_invest_in_the_colonies
-		cost = 10
+		cost = 5 #SPTchange
 
 		ai_will_do = {
 			factor = 1
@@ -678,7 +695,7 @@
 						has_state_flag = FRA_colonial_industry_target
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3 # SPTchange 2 -> 3
 				set_state_flag = FRA_colonial_industry_target
 			}
 			IF = {
@@ -707,6 +724,12 @@
 					}	
 				}
 			}
+			# SPTchange
+			custom_effect_tooltip = generic_skip_one_line_tt
+			reduce_focus_completion_cost = {
+				focus = { FRA_colonial_industry FRA_military_factories }
+				cost = 7
+			}
 		}
 	}
 	focus = {
@@ -715,7 +738,7 @@
 		available = {
 		}
 		prerequisite = { focus = FRA_algerie_france focus = FRA_invest_in_west_africa focus = FRA_invest_in_indochina focus = FRA_invest_in_syria }
-		x = 2
+		x = 3
 		y = 1
 		relative_position_id = FRA_algerie_france
 		cost = 10
@@ -731,16 +754,16 @@
 
 		search_filters = {  FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-			custom_effect_tooltip = FRA_colonial_industry_effect_tt
+			custom_effect_tooltip = SPT_FRA_colonial_industry_effect_tt # SPTchange
 			every_state = {
 				limit = {
 					is_owned_or_subject_trigger = yes 
 					has_state_flag = FRA_colonial_industry_target
 				}
-				add_extra_state_shared_building_slots = 2 # SPTchange
+				add_extra_state_shared_building_slots = 3 # SPTchange
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3 # SPTchange
 					instant_build = yes
 				}
 			}
@@ -790,7 +813,7 @@
 			}
 			amount_research_slots < 5
 		}
-		x = 0
+		x = 1
 		y = 1
 		relative_position_id = FRA_colonial_industry
 		cost = 10
@@ -804,7 +827,7 @@
 	focus = {
 		id = FRA_global_integration
 		icon = GFX_goal_generic_construction
-		x = 2
+		x = 3
 		y = 1
 		
 		prerequisite = {focus = FRA_colonial_industry }
