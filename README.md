@@ -1,5 +1,10 @@
 # Saving Private Tryin' Historical MP Full Changelog
 
+### 4.4.4
+
+#### Mongolia
+ - Can now send 100 volunteers after completing the 'The Golden Corp' focus
+
 ### 4.4.3
 
 #### General
